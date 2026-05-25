@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+</head>
+
+<body>
+    <header>
+        <h1 id="title">Survey Form</h1>
+        <p id="description">This is a survey for dash dash.</p>
+    </header>
+
+    <main>
+        <form id="survey-form">
+
+            <fieldset>
+
+                <legend>Personal Info:</legend>
+
+                <label for="name" id="name-label">Name</label>
+                <input required id="name" type="text" placeholder="FirstName LastName" />
+                <label for="email" id="email-label">Email</label>
+                <input required id="email" type="email" placeholder="example@gmail.com" />
+                <label for="number" id="number-label">Number</label>
+                <input id="number" type="number" min="10" max="12" placeholder="1234567890" />
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Selection:</legend>
+                <select id="dropdown" name="dropdown">
+                    <option value="option1">op2</option>
+                    <option value="option2">op1</option>
+                </select>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Radio:</legend>
+                <label for="radio1">Radio1</label>
+                <input type="radio" id="radio1" name="radio1" value="yes" />
+                <label for="radio2">Radio2</label>
+                <input type="radio" id="radio2" name="radio1" value="no" />
+            </fieldset>
+
+            <fieldset>
+                <legend>CheckBox:</legend>
+                <label for="checkbox1">Checkbox1</label>
+                <input type="checkbox" id="checkbox1" name="checkbox1" value="checkbox1" />
+                <label for="checkbox2">Checkbox2</label>
+                <input type="checkbox" id="checkbox1" name="checkbox2" value="checkbox2" />
+            </fieldset>
+
+            <label for="textArea">Text Area</label>
+            <textarea id="textArea" name="text"></textarea>
+
+            <br />
+            <button type="submit">Submit</button>
+
+        </form>
+    </main>
+</body>
+</html>

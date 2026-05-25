@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/html/">
+    <File Path="BookCatalogTable.html" />
+    <File Path="bookstore.html" />
+    <File Path="catBlogPage.html" />
+    <File Path="cat_website.html" />
+    <File Path="codingCompilation.html" />
+    <File Path="EventHub.html" />
+    <File Path="heart.html" />
+    <File Path="hotelFeedbackForum.html" />
+    <File Path="intro.html" />
+    <File Path="ListofMajorWebBrowsers.html" />
+    <File Path="MusicPlayer.html" />
+    <File Path="quoteText.html" />
+    <File Path="recepie.html" />
+    <File Path="SurveyForm.html" />
+    <File Path="table.html" />
+    <File Path="TravelAgency.html" />
+  </Folder>
+</Solution>
